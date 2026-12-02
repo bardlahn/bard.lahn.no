@@ -31,16 +31,16 @@ Du finner meg også andre steder på nettet:
 ## Bok: Hvem bestemmer over klimaet?
 ::
 
-::sidebar
-[![Bokomslag: Hvem bestemmer over klimaet?](:$url_assets:images/hvem-bestemmer-cover-s.png)](pub/hvem-bestemmer/)
-::
-
 Høsten 2025 ga jeg ut boka _Hvem bestemmer over klimaet? En kort bok om et nesten umulig spørsmål_ (Forlaget Manifest).<br/>
 
 Les [mer om boka](pub/hvem-bestemmer/), og presentasjoner og foredrag jeg har holdt om den.
 
-Du kan også høre meg diskutere flere tema fra boka med klimaminister Sigrun Aasland i [EKKO i NRK P2](https://radio.nrk.no/serie/ekko/IFAK02018926) (november 2026).
+::sidebar
+[![Bokomslag: Hvem bestemmer over klimaet?](:$url_assets:images/hvem-bestemmer-cover-s.png)](pub/hvem-bestemmer/)
+::
 
 ::quote
 Desember 2026: Kjøp boka til nedsatt pris fra [forlaget](https://forlaget.manifest.no/collections/alle-produkter/products/hvem-bestemmer-over-klimaet)!
 ::
+
+Du kan også høre meg diskutere flere tema fra boka med klimaminister Sigrun Aasland i en fersk episode av [EKKO i NRK P2](https://radio.nrk.no/serie/ekko/IFAK02018926) (november 2026).
