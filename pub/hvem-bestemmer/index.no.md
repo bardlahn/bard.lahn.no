@@ -33,7 +33,9 @@ __Les mer og bestill boka hos [Forlaget Manifest](:$head/url:).__
 
 ## Presentasjoner og arrangementer
 
-For en presentasjon av boka, hør [podkasten Erik M](https://podcasts.apple.com/no/podcast/1-b%C3%A5rd-lahn-hvorfor-klarer-vi-ikke-%C3%A5-l%C3%B8se-klimaproblemet/id1861847450?i=1000741545442&l=nb), der jeg diskuterer boka med klimajournalist Erik Martiniussen. Du kan også høre meg i samtale med klimaminister Sigrun Aasland om klimapolitikk i [EKKO i NRK P2](https://radio.nrk.no/serie/ekko/IFAK02018926).
+For en presentasjon av boka, hør [podkasten Erik M](https://podcasts.apple.com/no/podcast/1-b%C3%A5rd-lahn-hvorfor-klarer-vi-ikke-%C3%A5-l%C3%B8se-klimaproblemet/id1861847450?i=1000741545442&l=nb), der jeg diskuterer boka med klimajournalist Erik Martiniussen. 
+
+Du kan også høre meg i samtale med klimaminister Sigrun Aasland om klimapolitikk i [EKKO i NRK P2](https://radio.nrk.no/serie/ekko/IFAK02018926).
 
 Tidligere arrangementer og presentasjoner:
 
