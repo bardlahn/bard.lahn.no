@@ -31,9 +31,9 @@ Du finner meg også andre steder på nettet:
 ## Bok: Hvem bestemmer over klimaet?
 ::
 
-Høsten 2025 ga jeg ut boka _Hvem bestemmer over klimaet? En kort bok om et nesten umulig spørsmål_ (Forlaget Manifest).<br/>
+Høsten 2025 ga jeg ut boka _Hvem bestemmer over klimaet? En kort bok om et nesten umulig spørsmål_ (Forlaget Manifest).
 
-Boka kan nå **kjøpes til nedsatt pris** fra [forlaget](https://forlaget.manifest.no/collections/alle-produkter/products/hvem-bestemmer-over-klimaet) (desember 2026)
+**Desember 2026:** Boka kan nå [kjøpes til nedsatt pris](https://forlaget.manifest.no/collections/alle-produkter/products/hvem-bestemmer-over-klimaet) fra forlaget!
 
 Les [mer om boka](pub/hvem-bestemmer/), og presentasjoner og foredrag jeg har holdt om den.
 
