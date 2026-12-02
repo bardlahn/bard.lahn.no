@@ -37,6 +37,7 @@ Les mer om boka, presentasjoner og arrangementer på [denne siden](pub/hvem-best
 
 ::quote
 Desember 2026: Boka er nå på tilbud hos [Forlaget Manifest](https://forlaget.manifest.no/collections/alle-produkter/products/hvem-bestemmer-over-klimaet)!
+::
 
 ::sidebar
 [![Bokomslag: Hvem bestemmer over klimaet?](:$url_assets:images/hvem-bestemmer-cover-s.png)](pub/hvem-bestemmer/)
