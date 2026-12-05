@@ -44,7 +44,7 @@ Du kan også høre meg i samtale med klimaminister Sigrun Aasland om klimapoliti
 ::break
 ::
 
-### Tidligere arrangementer:
+**Tidligere arrangementer:**
 
 - 28.04.2026: [Bokpresentasjon på Stange bibliotek](https://www.facebook.com/events/1097400589229905/), Stange
 - 20.03.2026: [Panelsamtale](https://www.sv.uio.no/tik/forskning/aktuelt/arrangementer/gjesteforelesninger-seminarer/2026/klimakommunikasjon-som-hverdagsdemokrati.html) med Nina Wormbs på Universitetet i Oslo
