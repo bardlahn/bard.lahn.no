@@ -31,13 +31,23 @@ __Les mer og bestill boka hos [Forlaget Manifest](:$head/url:).__
 - [Altinget.no](https://www.altinget.no/artikkel/6-a-er-mesterlig-formidlingskunst-om-klima) kaller boka "mesterlig formidlingskunst om klima".
 - [Tidsskriftet Prosa](https://prosa.no/artikler/spalter/naturens-sak/et-oppslagsverk-til-krisetiden)s anmelder mener at den er "imponerende godt" skrevet. 
 
-## Presentasjoner og arrangementer
+## I media
 
 For en presentasjon av boka, hør [podkasten Erik M](https://podcasts.apple.com/no/podcast/1-b%C3%A5rd-lahn-hvorfor-klarer-vi-ikke-%C3%A5-l%C3%B8se-klimaproblemet/id1861847450?i=1000741545442&l=nb), der jeg diskuterer boka med klimajournalist Erik Martiniussen. 
 
 Du kan også høre meg i samtale med klimaminister Sigrun Aasland om klimapolitikk i [EKKO i NRK P2](https://radio.nrk.no/serie/ekko/IFAK02018926).
 
+## Arrangementer og presentasjoner
+
+::quote
+Kommende arrangementer
+::
+
+- 14.04.2027: Panelsamtale på Sandefjord bibliotek (mer informasjon kommer)
+
+::quote
 Tidligere arrangementer og presentasjoner:
+::
 
 - 28.04.2026: [Bokpresentasjon på Stange bibliotek](https://www.facebook.com/events/1097400589229905/), Stange
 - 20.03.2026: [Panelsamtale](https://www.sv.uio.no/tik/forskning/aktuelt/arrangementer/gjesteforelesninger-seminarer/2026/klimakommunikasjon-som-hverdagsdemokrati.html) med Nina Wormbs på Universitetet i Oslo
