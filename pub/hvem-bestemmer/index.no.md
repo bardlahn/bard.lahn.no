@@ -39,15 +39,9 @@ Du kan også høre meg i samtale med klimaminister Sigrun Aasland om klimapoliti
 
 ## Arrangementer og presentasjoner
 
-::quote
-Kommende arrangementer
-::
-
 - 14.04.2027: Panelsamtale på Sandefjord bibliotek (mer informasjon kommer)
 
-::quote
-Tidligere arrangementer og presentasjoner:
-::
+Tidligere arrangementer:
 
 - 28.04.2026: [Bokpresentasjon på Stange bibliotek](https://www.facebook.com/events/1097400589229905/), Stange
 - 20.03.2026: [Panelsamtale](https://www.sv.uio.no/tik/forskning/aktuelt/arrangementer/gjesteforelesninger-seminarer/2026/klimakommunikasjon-som-hverdagsdemokrati.html) med Nina Wormbs på Universitetet i Oslo
