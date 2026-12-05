@@ -41,7 +41,8 @@ Du kan også høre meg i samtale med klimaminister Sigrun Aasland om klimapoliti
 
 - 14.04.2027: Panelsamtale på Sandefjord bibliotek (mer informasjon kommer)
 
-  
+::break
+::
 
 ### Tidligere arrangementer:
 
