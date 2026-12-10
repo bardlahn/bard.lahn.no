@@ -30,13 +30,10 @@ In addition to my focus on GPFG, I have also done research on **digital fin-tech
 - Lahn (2026), **[Un-stranding fossil fuels: Bitcoin mining as an infrastructure of valuation](https://doi.org/10.3384/VS.2001-5992.2026.13.1.150-173).** _Valuation Studies_.
 - Lahn (2026), **[Oilfield bitcoin mining: Digital ethnographic material](https://doi.org/10.5281/zenodo.22796153).** Metadata for full dataset, available on _Zenodo_.
 
-::break
-::
-
-I will continue to develop my work on finance and economic valuation, and I am especially interested in bringing STS approaches to markets and valuation together with economic sociology and political economy.
-
 ::sidebar
 As a spin-off of my work on the Norwegian oil fund, I set up a bot that monitors how the fund votes in shareholder meetings.
 
 You can follow the bot's [alerts on Bluesky](https://bsky.app/profile/nbim-vote.bsky.social), or check out the [source code](https://github.com/bardlahn/nbim-voting/) of the project.
 ::
+
+I will continue to develop my work on finance and economic valuation, and I am especially interested in bringing STS approaches to markets and valuation together with economic sociology and political economy.
