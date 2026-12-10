@@ -30,8 +30,13 @@ Ved siden av SPU har jeg også forsket på **digital finansteknologi** og krypto
 - Lahn (2026), **[Un-stranding fossil fuels: Bitcoin mining as an infrastructure of valuation](https://doi.org/10.3384/VS.2001-5992.2026.13.1.150-173).** _Valuation Studies_.
 - Lahn (2026), **[Oilfield bitcoin mining: Digital ethnographic material](https://doi.org/10.5281/zenodo.22796153).** Metadata for datasett til artikkelen 'Un-stranding fossil fuels', tilgjengelig på _Zenodo_.
 
+::break
+::
+
 Jeg vil fortsette å utvikle forskningen min på finansteknologi og økonomisk verdsetting framover. Jeg er spesielt interessert i knytte sammen forskningslitteratur fra STS, verdsettings-studier og økonomisk sosiologi.
 
 ::sidebar
-Som en spin-off av arbeidet med SPU har jeg satt opp en bot som følger med på hvordan fondet stemmer på generalforsamlinger i selskapene det er invester i. Du kan følge botens [varslinger på Bluesky](https://bsky.app/profile/nbim-vote.bsky.social), eller sjekke [prosjektets kildekode](https://github.com/bardlahn/nbim-voting/).
+Som en spin-off av arbeidet med SPU har jeg satt opp en bot som følger med på hvordan fondet stemmer på generalforsamlinger i selskapene det er invester i. 
+
+Du kan følge botens [varslinger på Bluesky](https://bsky.app/profile/nbim-vote.bsky.social), eller sjekke [prosjektets kildekode](https://github.com/bardlahn/nbim-voting/).
 ::
