@@ -36,6 +36,7 @@ I have also done research on **digital fin-tech** and cryptocurrency. I have stu
 - Lahn (2026), **[Un-stranding fossil fuels: Bitcoin mining as an infrastructure of valuation](https://doi.org/10.3384/VS.2001-5992.2026.13.1.150-173).** _Valuation Studies_.
 - Lahn (2026), **[Oilfield bitcoin mining: Digital ethnographic material](https://doi.org/10.5281/zenodo.22796153).** Metadata for full dataset, available on _Zenodo_.
 
+
 ::break
 ::
 
