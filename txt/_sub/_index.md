@@ -218,6 +218,17 @@ sub-items:
         - ulikhet
       language: 'no'
       abstract: 'Gjør alvoret i klimakrisen at vi kan glemme spørsmål om skyld, ansvar og rettferdighet - eller blir de tvert imot viktigere?'
+  - iskanten-demokratisk-underskudd:
+      title: 'Iskanten og demokratisk underskudd i oljepolitikken'
+      date: '2026-12-11'
+      abstract: 'At oljeleting i Barentshavet blir tema i budsjettforhandlingene er et symptom på demokratisk underskudd i oljepolitikken.'
+      language: 'no'
+      tags:
+        - senterpartiet
+        - mdg
+        - demokrati
+        - barentshavet
+        - olje
   - klimaets-bestevenn-merkel-eller-solberg:
       title: 'Klimaets bestevenn - Merkel eller Solberg?'
       date: '2015-06-11'
