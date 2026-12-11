@@ -36,12 +36,15 @@ Men også oljeindustrien og det statlige forvaltningsapparatet tok konsekvensen 
 
 TFO står for «tildeling i forhåndsdefinerte områder». Ordningen består av at Sokkeldirektoratet og Energidepartementet definerer et område på kontinentalsokkelen der det alltid skal være mulig for oljeselskapene å søke om letelisenser, og der lisenser skal tildeles hvert eneste år. Dette området kan bare utvides, ikke innskrenkes. Og utvidelsen skal skje basert på såkalt «petroleumsfaglige vurderinger». Det høres komplisert ut, men det trenger ikke innebære noe mer enn at et område grenser til det området som allerede er del av ordningen. Altså: At et område ligger ved siden av et sted der oljeselskapene kan søke om å få lete, er i seg selv en grunn til at også dette området skal gjøres tilgjengelig for leting.
 
-Siden TFO-ordningen ble etablert, er det satt stadig nye rekorder i tildeling av letelisenser. Ordningen sikrer årlige tildelinger i et stadig større område, som nå omfatter det aller meste av norsk sokkel. Prosessen er i all hovedsak styrt av forvaltningen, og energiministeren har siste ord – Stortinget er ikke involvert. Vurderingene har i stor grad vært lukket for offentligheten – selv om miljøforvaltningens jevnlige protester mot stadige utvidelser av ordningen i det minste ikke holdes hemmelig lenger, slik de ble på 2000-tallet.
-
-::sidebar
-Jeg har skrevet mer om norsk demokrati og oljeindustriens makt i [Norsk Sosiologisk Tidsskrift (2023)](https://doi.org/10.18261/nost.7.4-5.5).
+::break
 ::
+
+Siden TFO-ordningen ble etablert, er det satt stadig nye rekorder i tildeling av letelisenser. Ordningen sikrer årlige tildelinger i et stadig større område, som nå omfatter det aller meste av norsk sokkel. Prosessen er i all hovedsak styrt av forvaltningen, og energiministeren har siste ord – Stortinget er ikke involvert. Vurderingene har i stor grad vært lukket for offentligheten – selv om miljøforvaltningens jevnlige protester mot stadige utvidelser av ordningen i det minste ikke holdes hemmelig lenger, slik de ble på 2000-tallet.
 
 Den politiske konsekvensen av dette ser vi i årets budsjettforhandlinger: Samtidig som oljeindustriens tilgang på leteområder har blitt en stadig viktigere konfliktlinje i norsk politikk, har den faktiske tildelingen av leteområder blitt ytterligere fjernet fra demokratisk styring og politisk debatt i Stortinget. Partier som ønsker en hånd på rattet i spørsmålet om oljevirksomhetens framtid, er derfor tvunget til å finne andre arenaer for å påvirke – som for eksempel forhandlingene om statsbudsjettet.
 
 Det er på denne bakgrunnen vi må forstå oljeindustriens reaksjoner på iskant-forliket. Det er naturlig at industriens representanter ønsker å verne om systemet som sikrer evig utvidelse av tilgjengelige leteområder med minimal offentlig debatt. Men det oljeselskapene kaller «forutsigbare rammebetingelser» kan like gjerne forstås som et grunnleggende demokratisk underskudd: En ordning som bevisst begrenser mulighetene for åpen politisk behandling av det viktigste spørsmålet for oljevirksomhetens framtid.
+
+::sidebar
+Jeg har skrevet mer om norsk demokrati og oljeindustriens makt i [Norsk Sosiologisk Tidsskrift (2023)](https://doi.org/10.18261/nost.7.4-5.5).
+::
