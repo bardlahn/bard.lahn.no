@@ -229,6 +229,7 @@ sub-items:
         - demokrati
         - barentshavet
         - olje
+        - iskanten
   - klimaets-bestevenn-merkel-eller-solberg:
       title: 'Klimaets bestevenn - Merkel eller Solberg?'
       date: '2015-06-11'

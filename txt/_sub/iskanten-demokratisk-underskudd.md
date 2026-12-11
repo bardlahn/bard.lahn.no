@@ -9,6 +9,7 @@ tags:
   - demokrati
   - barentshavet
   - olje
+  - iskanten
 type: blog
 ---
 **At oljeleting i Barentshavet blir tema i budsjettforhandlingene er et symptom på demokratisk underskudd i oljepolitikken.**
